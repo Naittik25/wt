@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|c:\\users\\archana\\source\\repos\\razorapp\\sessiondemo\\sessiondemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|solutionrelative:sessiondemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|c:\\users\\archana\\source\\repos\\razorapp\\sessiondemo\\sessiondemo\\views\\home\\rmsess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|solutionrelative:sessiondemo\\views\\home\\rmsess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|c:\\users\\archana\\source\\repos\\razorapp\\sessiondemo\\sessiondemo\\views\\home\\wf2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|solutionrelative:sessiondemo\\views\\home\\wf2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|c:\\users\\archana\\source\\repos\\razorapp\\sessiondemo\\sessiondemo\\views\\home\\getsession.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|solutionrelative:sessiondemo\\views\\home\\getsession.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|c:\\users\\archana\\source\\repos\\razorapp\\sessiondemo\\sessiondemo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|solutionrelative:sessiondemo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|c:\\users\\archana\\source\\repos\\razorapp\\sessiondemo\\sessiondemo\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|solutionrelative:sessiondemo\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|c:\\users\\archana\\source\\repos\\razorapp\\sessiondemo\\sessiondemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|solutionrelative:sessiondemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|c:\\users\\archana\\source\\repos\\razorapp\\sessiondemo\\sessiondemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6D5FAEA8-AC17-4992-8DE0-2CDF869623E5}|SessionDemo\\SessionDemo.csproj|solutionrelative:sessiondemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "SessionDemo\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "SessionDemo\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-04T09:49:32.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Program.cs",
+              "RelativeDocumentMoniker": "SessionDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Program.cs",
+              "RelativeToolTip": "SessionDemo\\Program.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAnwBUAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-03T07:57:01.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SessionDemo\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SessionDemo\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-25T13:26:48.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "rmsess.cshtml",
+              "DocumentMoniker": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Home\\rmsess.cshtml",
+              "RelativeDocumentMoniker": "SessionDemo\\Views\\Home\\rmsess.cshtml",
+              "ToolTip": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Home\\rmsess.cshtml",
+              "RelativeToolTip": "SessionDemo\\Views\\Home\\rmsess.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-09T05:16:38.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "wf2.cshtml",
+              "DocumentMoniker": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Home\\wf2.cshtml",
+              "RelativeDocumentMoniker": "SessionDemo\\Views\\Home\\wf2.cshtml",
+              "ToolTip": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Home\\wf2.cshtml",
+              "RelativeToolTip": "SessionDemo\\Views\\Home\\wf2.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-08T14:11:17.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "getsession.cshtml",
+              "DocumentMoniker": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Home\\getsession.cshtml",
+              "RelativeDocumentMoniker": "SessionDemo\\Views\\Home\\getsession.cshtml",
+              "ToolTip": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Home\\getsession.cshtml",
+              "RelativeToolTip": "SessionDemo\\Views\\Home\\getsession.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-09-08T13:59:19.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SessionDemo\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SessionDemo\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAwCcAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-08T13:54:43.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SessionDemo\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ARCHANA\\source\\repos\\RazorApp\\SessionDemo\\SessionDemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SessionDemo\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAnwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-02T17:30:14.258Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

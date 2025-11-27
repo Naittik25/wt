@@ -1,0 +1,13 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+<div class="text-center">
+   <form method="post" asp-action="Index" asp-controller="Home">
+       Enter cookie Value:<br />
+        <input type="text" name="txtcookie" /> <br />
+        <button type="submit">GetCookie</button>
+        <button type="submit" asp-action="Delete">Delete</button><br />
+       <label>@ViewBag.msg</label>
+
+   </form>
+</div>

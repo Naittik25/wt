@@ -1,0 +1,46 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+<div>
+@if(Model.err.Length >0)
+{
+    <div>
+            <label value=""> @Model.err</label>
+        </div>
+    }
+    else if(Model.succ.Length>0)
+    {
+        <div>
+            <label value="">@Model.succ</label>
+        </div>
+
+    }
+</div>
+<form method="post">
+    <h1>Validations </h1> 
+    <table>
+        <tr>
+            <td><label>Enter Name</label></td>
+            <td><input type="text" asp-for="Name" />
+                <span asp-validation-for="Name" class="text-danger"></span></td>
+        </tr>
+        <tr>
+            <td><label>Email</label></td>
+            <td><input type="text" asp-for="Email" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </td>
+        </tr>
+        <tr>
+            <td><button type="submit">Submit</button></td>
+           
+        </tr>
+    </table>
+
+</form>

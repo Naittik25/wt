@@ -1,0 +1,10 @@
+﻿@model Agedemo.Models.Agedata
+@{
+    ViewData["Title"] = "Home Page";
+}
+<form method="post" asp-action="Index" asp-controller="Home">
+    Enter age : <input type="int" asp-for="getage" />
+    <input type="submit" value="retrieve age" />
+    <input type="text" value="@ViewBag.res" />
+
+</form>

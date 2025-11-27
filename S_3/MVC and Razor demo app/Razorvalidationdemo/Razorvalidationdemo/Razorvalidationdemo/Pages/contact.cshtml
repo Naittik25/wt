@@ -1,0 +1,41 @@
+﻿@page
+@model Razorvalidationdemo.Pages.contactModel
+@{
+}
+<div class="row">
+	<div class="col-lg-9 mx-auto rounded border p-3">
+		<h2 class="text-center mb-5">Contact Form</h2>
+
+		<form method="post">
+			<table>
+				<tr>
+					<td></td>
+					<td><label>Name</label></td>
+					<td>
+						<input class="form-control" asp-for="Name" />
+						<span asp-validation-for="Name" class="text-danger"></span>
+					</td>
+				</tr>
+				<tr>
+					<td><label>age</label></td>
+					<td>
+						<input class="form-control" asp-for="Age" />
+						<span asp-validation-for="Age" class="text-danger"></span>
+					</td>
+				</tr>
+				<tr>
+					<td><label>DOB</label></td>
+					<td>
+						<input class="form-control" asp-for="DOB" />
+						<span asp-validation-for="DOB" class="text-danger"></span>
+					</td>
+				</tr>
+				<tr>
+					<td><button type="submit">Submit</button></td>
+
+				</tr>
+			</table>
+		</form>
+	</div>
+</div>
+
